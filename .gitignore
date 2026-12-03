@@ -1,0 +1,4 @@
+tools/raw/
+tools/frames/
+__pycache__/
+.DS_Store
