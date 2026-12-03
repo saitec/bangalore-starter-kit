@@ -1,0 +1,23 @@
+name: validate-data
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check startups.json
+        run: |
+          python3 - <<'PY'
+          import json,sys
+          d=json.load(open('data/startups.json'))
+          bad=[]
+          for i,s in enumerate(d):
+            for k in ['name','sector','lat','lon','address','fact']:
+              if k not in s or s[k] in ('',None): bad.append(f"#{i} {s.get('name','?')}: missing {k}")
+            if not (12.7<s.get('lat',0)<13.3 and 77.3<s.get('lon',0)<77.9): bad.append(f"#{i} {s.get('name','?')}: lat/lon is outside Bangalore")
+          names=[s['name'] for s in d]
+          dup={n for n in names if names.count(n)>1}
+          if dup: bad.append('duplicates: '+', '.join(sorted(dup)))
+          print('\n'.join(bad) or f'{len(d)} pins look good')
+          sys.exit(1 if bad else 0)
+          PY

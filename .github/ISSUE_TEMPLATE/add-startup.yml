@@ -1,0 +1,22 @@
+name: Add or fix a startup pin
+description: Put your startup on the map, or fix a wrong pin or fact
+title: "Pin: "
+labels: [pin]
+body:
+  - type: input
+    id: name
+    attributes: {label: Startup name}
+    validations: {required: true}
+  - type: input
+    id: address
+    attributes: {label: Office address in Bangalore}
+    validations: {required: true}
+  - type: input
+    id: latlon
+    attributes: {label: "Lat, lon (optional)", placeholder: "12.9150, 77.6449"}
+  - type: input
+    id: fact
+    attributes: {label: One fun, true line}
+  - type: textarea
+    id: notes
+    attributes: {label: Anything else (what's wrong with the current pin, sources)}

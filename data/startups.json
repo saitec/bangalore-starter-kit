@@ -1,0 +1,482 @@
+[
+  {
+    "name": "ShopOS",
+    "sector": "AI · Creative",
+    "founded": 2024,
+    "lat": 12.915,
+    "lon": 77.64496,
+    "address": "4th Floor, Urban Vault, 1781, 19th Main Rd, Sector 1, HSR Layout",
+    "fact": "A creative company: a collective of studios running on one AI OS. Backed by Binny Bansal’s 3STATE Ventures. Its founders built Scapic, which Flipkart acquired in 2020.",
+    "source": "Public company listing (Urban Vault, 1781, 19th Main Rd, HSR Layout)"
+  },
+  {
+    "name": "Pixxel",
+    "sector": "Space-tech",
+    "founded": 2019,
+    "lat": 12.97827,
+    "lon": 77.6452,
+    "address": "722, CMH Road, Indiranagar",
+    "fact": "Builds hyperspectral imaging satellites. Its first commercial Firefly satellites went up in January 2025.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Postman",
+    "sector": "Dev tools",
+    "founded": 2014,
+    "lat": 12.97383,
+    "lon": 77.6444,
+    "address": "Indiranagar",
+    "fact": "Began as a side-project Chrome extension for testing APIs. Now one of the world’s biggest API platforms.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "CRED",
+    "sector": "Fintech",
+    "founded": 2018,
+    "lat": 12.96996,
+    "lon": 77.64104,
+    "address": "769, 12th Main, Indiranagar",
+    "fact": "Kunal Shah’s second big company. On the map, its Indiranagar offices are named aero, terra and aqua.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Freecharge",
+    "sector": "Fintech",
+    "founded": 2010,
+    "lat": 12.983,
+    "lon": 77.6387,
+    "address": "Indiranagar",
+    "fact": "Kunal Shah’s first big company, a short walk from his second.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "YourStory",
+    "sector": "Media",
+    "founded": 2008,
+    "lat": 12.98229,
+    "lon": 77.64024,
+    "address": "Indiranagar",
+    "fact": "Shradha Sharma’s newsroom, telling Indian startup stories since 2008.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Beaconstac",
+    "sector": "SaaS",
+    "founded": null,
+    "lat": 12.98182,
+    "lon": 77.64051,
+    "address": "Indiranagar",
+    "fact": "QR codes and beacons for brands, built by Mobstac.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "HealthifyMe",
+    "sector": "Healthtech",
+    "founded": 2012,
+    "lat": 12.97062,
+    "lon": 77.6471,
+    "address": "Indiranagar",
+    "fact": "Calorie tracking with an AI nutrition coach.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Zomato",
+    "sector": "Food delivery",
+    "founded": 2008,
+    "lat": 12.93519,
+    "lon": 77.61448,
+    "address": "5th Block, Koramangala",
+    "fact": "Its parent company renamed itself Eternal in 2025.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "HackerEarth",
+    "sector": "HR tech",
+    "founded": 2012,
+    "lat": 12.9338,
+    "lon": 77.61473,
+    "address": "Salarpuria Business Center, 5th A Block, Koramangala",
+    "fact": "Runs coding challenges and hackathons for developers.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Juspay",
+    "sector": "Fintech",
+    "founded": 2012,
+    "lat": 12.94006,
+    "lon": 77.62291,
+    "address": "444, 18th Main, Koramangala",
+    "fact": "Payments plumbing. Open-sourced its payment switch, Hyperswitch.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Ola",
+    "sector": "Mobility",
+    "founded": 2010,
+    "lat": 12.93372,
+    "lon": 77.62379,
+    "address": "Koramangala",
+    "fact": "Ride-hailing giant. Its AI spin-off Krutrim became India’s first AI unicorn in 2024.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Synup",
+    "sector": "SaaS",
+    "founded": null,
+    "lat": 12.93708,
+    "lon": 77.62478,
+    "address": "596, 6th Cross, Koramangala",
+    "fact": "Keeps local business listings in sync across the web.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Udaan",
+    "sector": "B2B commerce",
+    "founded": 2016,
+    "lat": 12.91189,
+    "lon": 77.64039,
+    "address": "17th Cross, Sector 3, HSR Layout",
+    "fact": "Started by three ex-Flipkart leaders on 17th Cross, Sector 3, nicknamed Unicorn Street.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Whatfix",
+    "sector": "SaaS",
+    "founded": 2014,
+    "lat": 12.91186,
+    "lon": 77.64025,
+    "address": "Sector 3, HSR Layout",
+    "fact": "Makes the in-app walkthrough pop-ups that teach you new software.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Zetwerk",
+    "sector": "Manufacturing",
+    "founded": 2018,
+    "lat": 12.91243,
+    "lon": 77.64006,
+    "address": "Sector 3, HSR Layout",
+    "fact": "A marketplace for contract manufacturing, from steel structures to electronics.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Khatabook",
+    "sector": "Fintech",
+    "founded": 2018,
+    "lat": 12.91174,
+    "lon": 77.64427,
+    "address": "HSR Layout",
+    "fact": "A digital ledger that replaced the shopkeeper’s paper khata.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "MyGate",
+    "sector": "Proptech",
+    "founded": 2016,
+    "lat": 12.91219,
+    "lon": 77.63624,
+    "address": "HSR Layout",
+    "fact": "Gated-community security app, co-founded by ex-Army officer Vijay Arisetty.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Razorpay",
+    "sector": "Fintech",
+    "founded": 2014,
+    "lat": 12.93905,
+    "lon": 77.60951,
+    "address": "Adugodi, next to Koramangala",
+    "fact": "Founded by two IIT Roorkee grads. Went through Y Combinator (W15).",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Ather Energy",
+    "sector": "EV",
+    "founded": 2013,
+    "lat": 12.93271,
+    "lon": 77.6036,
+    "address": "Tower D, IBC Knowledge Park, Bannerghatta Road",
+    "fact": "IIT Madras-born e-scooter maker. Listed on the stock exchanges in 2025.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Byju’s",
+    "sector": "Edtech",
+    "founded": 2011,
+    "lat": 12.93266,
+    "lon": 77.60349,
+    "address": "IBC Knowledge Park, Bannerghatta Road",
+    "fact": "Valued at $22B in 2022, India’s most valuable startup at the time.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "slice",
+    "sector": "Fintech",
+    "founded": 2016,
+    "lat": 12.93325,
+    "lon": 77.63057,
+    "address": "Koramangala",
+    "fact": "A card startup that merged with a small finance bank.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Ola Electric",
+    "sector": "EV",
+    "founded": 2017,
+    "lat": 12.93162,
+    "lon": 77.63232,
+    "address": "Koramangala",
+    "fact": "Listed in August 2024. Builds scooters at its Futurefactory in Tamil Nadu.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Acko",
+    "sector": "Insurtech",
+    "founded": 2016,
+    "lat": 12.91364,
+    "lon": 77.6243,
+    "address": "Near HSR Layout",
+    "fact": "A digital-first insurer with no agents.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Capillary",
+    "sector": "SaaS",
+    "founded": 2008,
+    "lat": 12.91319,
+    "lon": 77.62571,
+    "address": "Near HSR Layout",
+    "fact": "Runs loyalty programmes for retail brands worldwide.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Unacademy",
+    "sector": "Edtech",
+    "founded": 2015,
+    "lat": 12.95185,
+    "lon": 77.64076,
+    "address": "Domlur",
+    "fact": "Began as Gaurav Munjal’s YouTube channel in 2010.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Zeta",
+    "sector": "Banking tech",
+    "founded": 2015,
+    "lat": 12.96007,
+    "lon": 77.64337,
+    "address": "Domlur",
+    "fact": "Bhavin Turakhia’s banking-software company.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Zerodha",
+    "sector": "Fintech",
+    "founded": 2010,
+    "lat": 12.90452,
+    "lon": 77.60148,
+    "address": "Bannerghatta Road, JP Nagar",
+    "fact": "A stockbroker built without raising outside capital.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Clear",
+    "sector": "Fintech",
+    "founded": 2011,
+    "lat": 12.90011,
+    "lon": 77.63118,
+    "address": "HSR Layout fringe",
+    "fact": "Formerly ClearTax. Made filing tax returns online less painful.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Practo",
+    "sector": "Healthtech",
+    "founded": 2008,
+    "lat": 12.91536,
+    "lon": 77.59944,
+    "address": "26, Bannerghatta Road",
+    "fact": "A pioneer of booking doctors online.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Bounce",
+    "sector": "Mobility",
+    "founded": 2014,
+    "lat": 12.9159,
+    "lon": 77.59889,
+    "address": "Bannerghatta Road",
+    "fact": "Scooter rentals turned EV maker with battery swapping.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Flipkart",
+    "sector": "E-commerce",
+    "founded": 2007,
+    "lat": 12.92694,
+    "lon": 77.69264,
+    "address": "Embassy Tech Village, Outer Ring Road",
+    "fact": "Sachin and Binny Bansal started it by selling books from a Koramangala apartment.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Swiggy",
+    "sector": "Food delivery",
+    "founded": 2014,
+    "lat": 12.98561,
+    "lon": 77.74897,
+    "address": "Whitefield (office on the map)",
+    "fact": "Born in Koramangala in 2014. Listed on the stock exchanges in November 2024.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Zepto",
+    "sector": "Quick commerce",
+    "founded": 2021,
+    "lat": 12.91666,
+    "lon": 77.67135,
+    "address": "Bharat IT Park, Sarjapur Road, Harlur",
+    "fact": "Started by two Stanford dropouts promising groceries in 10 minutes.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Meesho",
+    "sector": "Social commerce",
+    "founded": 2015,
+    "lat": 12.93851,
+    "lon": 77.69031,
+    "address": "Outer Ring Road, Bellandur",
+    "fact": "Started by helping small sellers sell over WhatsApp.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "PhonePe",
+    "sector": "Payments",
+    "founded": 2015,
+    "lat": 12.92986,
+    "lon": 77.68679,
+    "address": "Outer Ring Road, Bellandur",
+    "fact": "UPI app. Acquired by Flipkart in 2016, later spun out.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Myntra",
+    "sector": "Fashion",
+    "founded": 2007,
+    "lat": 12.94375,
+    "lon": 77.69876,
+    "address": "Outer Ring Road, Kadubeesanahalli",
+    "fact": "Started out with personalised gifts. Acquired by Flipkart in 2014.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "InMobi",
+    "sector": "Ad-tech",
+    "founded": 2007,
+    "lat": 12.93518,
+    "lon": 77.69451,
+    "address": "Embassy Tech Square, Kadubeesanahalli",
+    "fact": "Widely called India’s first unicorn, back in 2011.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Freshworks",
+    "sector": "SaaS",
+    "founded": 2010,
+    "lat": 12.92122,
+    "lon": 77.68411,
+    "address": "Outer Ring Road, Bellandur",
+    "fact": "Born in Chennai. Became the first Indian SaaS company on Nasdaq in 2021.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "NoBroker",
+    "sector": "Proptech",
+    "founded": 2014,
+    "lat": 12.91445,
+    "lon": 77.67736,
+    "address": "Sarjapur Road",
+    "fact": "Rentals without the broker’s cut.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Rapido",
+    "sector": "Mobility",
+    "founded": 2015,
+    "lat": 12.93213,
+    "lon": 77.68368,
+    "address": "Outer Ring Road, Bellandur",
+    "fact": "Bike taxis that slip through Bengaluru traffic.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Shadowfax",
+    "sector": "Logistics",
+    "founded": 2015,
+    "lat": 12.93145,
+    "lon": 77.6852,
+    "address": "Outer Ring Road, Bellandur",
+    "fact": "Delivery logistics. Listed on the stock market in January 2026.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Navi",
+    "sector": "Fintech",
+    "founded": 2018,
+    "lat": 12.92677,
+    "lon": 77.66603,
+    "address": "Outer Ring Road, Bellandur",
+    "fact": "Sachin Bansal’s fintech after Flipkart.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Jupiter",
+    "sector": "Neobank",
+    "founded": 2019,
+    "lat": 12.94215,
+    "lon": 77.6947,
+    "address": "Outer Ring Road",
+    "fact": "A mobile-first neobank.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "smallcase",
+    "sector": "Fintech",
+    "founded": 2015,
+    "lat": 12.96607,
+    "lon": 77.60347,
+    "address": "Central Bengaluru",
+    "fact": "Ready-made baskets of stocks.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Livspace",
+    "sector": "Home interiors",
+    "founded": 2014,
+    "lat": 12.97569,
+    "lon": 77.59746,
+    "address": "Central Bengaluru",
+    "fact": "Home interiors, designed online.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Digantara",
+    "sector": "Space-tech",
+    "founded": 2018,
+    "lat": 13.0471,
+    "lon": 77.58105,
+    "address": "Hebbal",
+    "fact": "Tracks space debris and satellites from orbit.",
+    "source": "OpenStreetMap office tag"
+  },
+  {
+    "name": "Bellatrix Aerospace",
+    "sector": "Space-tech",
+    "founded": 2015,
+    "lat": 12.99672,
+    "lon": 77.58501,
+    "address": "Sadashivanagar",
+    "fact": "Builds electric propulsion for satellites.",
+    "source": "OpenStreetMap office tag"
+  }
+]
