@@ -26,8 +26,8 @@ Built in one long night, 4 December 2026, from 3 am to 5 am IST.
 - Rebuilt one to one from OpenStreetMap: about 14,000 buildings, 1,600 roads, lakes, parks, trees, cafés, pubs and the metro.
 - Bloom, outline, tilt-shift, grade and FXAA.
 - Weather vibes, live IST time and fireworks.
-- [Play v2](versions/v2-osm-city/)
+- [v2 source](https://github.com/saitec/bangalore-starter-kit/blob/d500e7f336ce3e7c7741f2c9a7ea850d244d3057/versions/v2-osm-city/index.html) (kept in git history)
 
 ## v1 · The diorama
 - Hand-made low-poly islands in the spirit of Windland.
-- [Play v1](versions/v1-diorama/)
+- [v1 source](https://github.com/saitec/bangalore-starter-kit/blob/d500e7f336ce3e7c7741f2c9a7ea850d244d3057/versions/v1-diorama/index.html) (kept in git history)

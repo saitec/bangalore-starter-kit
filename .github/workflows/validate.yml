@@ -21,3 +21,15 @@ jobs:
           print('\n'.join(bad) or f'{len(d)} pins look good')
           sys.exit(1 if bad else 0)
           PY
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: index.html matches src/ (if this fails, run sh build.sh and commit index.html)
+        run: |
+          sh build.sh
+          git diff --exit-code --stat -- index.html
+      - name: The game script parses
+        run: |
+          python3 -c "import re; h=open('index.html').read(); s=re.findall(r'<script>(.*?)</script>', h, re.S); assert len(s) == 1; open('/tmp/game.js', 'w').write(s[0])"
+          node --check /tmp/game.js

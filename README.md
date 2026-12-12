@@ -205,14 +205,13 @@ Opening `index.html` straight from disk won't load the map, so serve the folder.
 Deep links work. [`?pin=shopos`](https://saitec.github.io/bangalore-starter-kit/?pin=shopos) drops you straight onto a startup.
 
 ```
-index.html            the whole game, built from src/
+index.html            the whole game, built from src/ by build.sh (CI checks they match)
 city.json             the three neighbourhoods, from OpenStreetMap (ODbL)
 data/startups.json    the startup pins, which you can edit
 src/                  the game split into readable parts
 build.sh              stitches src/ back into index.html
 tools/                rebuild the map, record the GIFs
 docs/                 how it works
-versions/             v1 and v2, playable as they shipped
 media/                GIFs, stills and the mockup
 ```
 
