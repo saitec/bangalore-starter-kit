@@ -153,7 +153,7 @@ function frame(){
     DATA=JSON.parse(new TextDecoder().decode(buf));
   }catch(e){$('lp').textContent='Could not load the map. Refresh to try again.';return;}
   for(const [i,D] of DATA.isl.entries()){$('lp').textContent='raising '+PLACE[D.k].en;await new Promise(r=>setTimeout(r,20));build(D,i);}
-  try{const r=await fetch('data/startups.json');if(r.ok){const j=await r.json();if(Array.isArray(j)&&j.length){STARTUPS.length=0;j.forEach(s=>STARTUPS.push([s.lat,s.lon,s.name,s.sector,s.founded||null,s.fact,s.address]));}}}catch(e){}
+  try{const r=await fetch('data/startups.json');if(r.ok){const j=await r.json();if(Array.isArray(j)&&j.length){STARTUPS.length=0;j.forEach(s=>STARTUPS.push([s.lat,s.lon,s.name,s.sector,s.founded||null,s.fact,s.address]));}}}catch(e){console.warn('startup pins: data/startups.json did not load',e);}
   atmosphere();buildModes();buildFireflies();kitRender();
   HO.set(CENTER.x+600,-700,CENTER.z+9800);
   ISL.forEach(I=>{const s=PLACE[I.k],el=document.createElement('div');el.className='tag';el.innerHTML='<div><small></small><span></span></div>';el.querySelector('small').textContent=s.kn;el.querySelector('span').textContent=s.en;el.addEventListener('click',()=>go(I.k));document.body.appendChild(el);I.tag=el;});

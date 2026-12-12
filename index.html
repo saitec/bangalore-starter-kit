@@ -981,57 +981,9 @@ $('bSound').addEventListener('click',async e=>{try{if(!ac)audio();soundOn=!sound
 
 
 /* ================= startups, cafés, pubs: modes, pins, crawls, camera choreography ================= */
-/* Office locations come from OpenStreetMap office tags (may be out of date). [lat, lon, name, sector, founded, fact, address] */
-const STARTUPS=[
- [12.915,77.64496,'ShopOS','AI · Creative',2024,'A creative company: a collective of studios running on one AI OS. Backed by Binny Bansal’s 3STATE Ventures. Its founders built Scapic, which Flipkart acquired in 2020.','4th Floor, Urban Vault, 1781, 19th Main Rd, Sector 1, HSR Layout'],
- [12.97827,77.6452,'Pixxel','Space-tech',2019,'Builds hyperspectral imaging satellites. Its first commercial Firefly satellites went up in January 2025.','722, CMH Road, Indiranagar'],
- [12.97383,77.6444,'Postman','Dev tools',2014,'Began as a side-project Chrome extension for testing APIs. Now one of the world’s biggest API platforms.','Indiranagar'],
- [12.96996,77.64104,'CRED','Fintech',2018,'Kunal Shah’s second big company. On the map, its Indiranagar offices are named aero, terra and aqua.','769, 12th Main, Indiranagar'],
- [12.983,77.6387,'Freecharge','Fintech',2010,'Kunal Shah’s first big company, a short walk from his second.','Indiranagar'],
- [12.98229,77.64024,'YourStory','Media',2008,'Shradha Sharma’s newsroom, telling Indian startup stories since 2008.','Indiranagar'],
- [12.98182,77.64051,'Beaconstac','SaaS',null,'QR codes and beacons for brands, built by Mobstac.','Indiranagar'],
- [12.97062,77.6471,'HealthifyMe','Healthtech',2012,'Calorie tracking with an AI nutrition coach.','Indiranagar'],
- [12.93519,77.61448,'Zomato','Food delivery',2008,'Its parent company renamed itself Eternal in 2025.','5th Block, Koramangala'],
- [12.9338,77.61473,'HackerEarth','HR tech',2012,'Runs coding challenges and hackathons for developers.','Salarpuria Business Center, 5th A Block, Koramangala'],
- [12.94006,77.62291,'Juspay','Fintech',2012,'Payments plumbing. Open-sourced its payment switch, Hyperswitch.','444, 18th Main, Koramangala'],
- [12.93372,77.62379,'Ola','Mobility',2010,'Ride-hailing giant. Its AI spin-off Krutrim became India’s first AI unicorn in 2024.','Koramangala'],
- [12.93708,77.62478,'Synup','SaaS',null,'Keeps local business listings in sync across the web.','596, 6th Cross, Koramangala'],
- [12.91189,77.64039,'Udaan','B2B commerce',2016,'Started by three ex-Flipkart leaders on 17th Cross, Sector 3, nicknamed Unicorn Street.','17th Cross, Sector 3, HSR Layout'],
- [12.91186,77.64025,'Whatfix','SaaS',2014,'Makes the in-app walkthrough pop-ups that teach you new software.','Sector 3, HSR Layout'],
- [12.91243,77.64006,'Zetwerk','Manufacturing',2018,'A marketplace for contract manufacturing, from steel structures to electronics.','Sector 3, HSR Layout'],
- [12.91174,77.64427,'Khatabook','Fintech',2018,'A digital ledger that replaced the shopkeeper’s paper khata.','HSR Layout'],
- [12.91219,77.63624,'MyGate','Proptech',2016,'Gated-community security app, co-founded by ex-Army officer Vijay Arisetty.','HSR Layout'],
- [12.93905,77.60951,'Razorpay','Fintech',2014,'Founded by two IIT Roorkee grads. Went through Y Combinator (W15).','Adugodi, next to Koramangala'],
- [12.93271,77.6036,'Ather Energy','EV',2013,'IIT Madras-born e-scooter maker. Listed on the stock exchanges in 2025.','Tower D, IBC Knowledge Park, Bannerghatta Road'],
- [12.93266,77.60349,'Byju’s','Edtech',2011,'Valued at $22B in 2022, India’s most valuable startup at the time.','IBC Knowledge Park, Bannerghatta Road'],
- [12.93325,77.63057,'slice','Fintech',2016,'A card startup that merged with a small finance bank.','Koramangala'],
- [12.93162,77.63232,'Ola Electric','EV',2017,'Listed in August 2024. Builds scooters at its Futurefactory in Tamil Nadu.','Koramangala'],
- [12.91364,77.6243,'Acko','Insurtech',2016,'A digital-first insurer with no agents.','Near HSR Layout'],
- [12.91319,77.62571,'Capillary','SaaS',2008,'Runs loyalty programmes for retail brands worldwide.','Near HSR Layout'],
- [12.95185,77.64076,'Unacademy','Edtech',2015,'Began as Gaurav Munjal’s YouTube channel in 2010.','Domlur'],
- [12.96007,77.64337,'Zeta','Banking tech',2015,'Bhavin Turakhia’s banking-software company.','Domlur'],
- [12.90452,77.60148,'Zerodha','Fintech',2010,'A stockbroker built without raising outside capital.','Bannerghatta Road, JP Nagar'],
- [12.90011,77.63118,'Clear','Fintech',2011,'Formerly ClearTax. Made filing tax returns online less painful.','HSR Layout fringe'],
- [12.91536,77.59944,'Practo','Healthtech',2008,'A pioneer of booking doctors online.','26, Bannerghatta Road'],
- [12.9159,77.59889,'Bounce','Mobility',2014,'Scooter rentals turned EV maker with battery swapping.','Bannerghatta Road'],
- [12.92694,77.69264,'Flipkart','E-commerce',2007,'Sachin and Binny Bansal started it by selling books from a Koramangala apartment.','Embassy Tech Village, Outer Ring Road'],
- [12.98561,77.74897,'Swiggy','Food delivery',2014,'Born in Koramangala in 2014. Listed on the stock exchanges in November 2024.','Whitefield (office on the map)'],
- [12.91666,77.67135,'Zepto','Quick commerce',2021,'Started by two Stanford dropouts promising groceries in 10 minutes.','Bharat IT Park, Sarjapur Road, Harlur'],
- [12.93851,77.69031,'Meesho','Social commerce',2015,'Started by helping small sellers sell over WhatsApp.','Outer Ring Road, Bellandur'],
- [12.92986,77.68679,'PhonePe','Payments',2015,'UPI app. Acquired by Flipkart in 2016, later spun out.','Outer Ring Road, Bellandur'],
- [12.94375,77.69876,'Myntra','Fashion',2007,'Started out with personalised gifts. Acquired by Flipkart in 2014.','Outer Ring Road, Kadubeesanahalli'],
- [12.93518,77.69451,'InMobi','Ad-tech',2007,'Widely called India’s first unicorn, back in 2011.','Embassy Tech Square, Kadubeesanahalli'],
- [12.92122,77.68411,'Freshworks','SaaS',2010,'Born in Chennai. Became the first Indian SaaS company on Nasdaq in 2021.','Outer Ring Road, Bellandur'],
- [12.91445,77.67736,'NoBroker','Proptech',2014,'Rentals without the broker’s cut.','Sarjapur Road'],
- [12.93213,77.68368,'Rapido','Mobility',2015,'Bike taxis that slip through Bengaluru traffic.','Outer Ring Road, Bellandur'],
- [12.93145,77.6852,'Shadowfax','Logistics',2015,'Delivery logistics. Listed on the stock market in January 2026.','Outer Ring Road, Bellandur'],
- [12.92677,77.66603,'Navi','Fintech',2018,'Sachin Bansal’s fintech after Flipkart.','Outer Ring Road, Bellandur'],
- [12.94215,77.6947,'Jupiter','Neobank',2019,'A mobile-first neobank.','Outer Ring Road'],
- [12.96607,77.60347,'smallcase','Fintech',2015,'Ready-made baskets of stocks.','Central Bengaluru'],
- [12.97569,77.59746,'Livspace','Home interiors',2014,'Home interiors, designed online.','Central Bengaluru'],
- [13.0471,77.58105,'Digantara','Space-tech',2018,'Tracks space debris and satellites from orbit.','Hebbal'],
- [12.99672,77.58501,'Bellatrix Aerospace','Space-tech',2015,'Builds electric propulsion for satellites.','Sadashivanagar']
-];
+/* Startup pins load from data/startups.json at boot (see the load step in g_frame.js), so that file is the only list.
+   Each entry becomes [lat, lon, name, sector, founded, fact, address]. Office locations come from OpenStreetMap office tags. */
+const STARTUPS=[];
 const LINEAGE=[['Flipkart','ShopOS','Scapic → Flipkart → ShopOS'],['Flipkart','Myntra','Flipkart bought it, 2014'],['Flipkart','PhonePe','Flipkart bought it, 2016'],['Flipkart','Navi','Sachin Bansal’s next act'],['Flipkart','Udaan','Ex-Flipkart founders'],['Freecharge','CRED','Kunal Shah, twice'],['Ola','Ola Electric','Bhavish Aggarwal, twice']];
 const AREA_FACT={indiranagar:'Freecharge and CRED, both Kunal Shah companies, sit a short walk apart.',koramangala:'Flipkart and Swiggy were both born in Koramangala.',hsr:'17th Cross, Sector 3 is nicknamed Unicorn Street.'};
 const SECT_COL={'AI · Creative':'#ff3f9a',Fintech:'#7dff9e',EV:'#5fe3ff','Space-tech':'#b49cff',SaaS:'#ffc56b','Dev tools':'#ffc56b',Mobility:'#ff9a6b',Edtech:'#ffd16b'};
@@ -1172,6 +1124,7 @@ function nextItem(){
 }
 $('cN').addEventListener('click',e=>{e.preventDefault();nextItem();});
 function visit(it){
+  if(!it)return; /* no pins if data/startups.json failed to load */
   if(it.kind!=='startups'&&it.I.k!==current&&!H.on){current=it.I.k;document.querySelectorAll('#links button,#menu button').forEach(b=>b.setAttribute('aria-current',b.dataset.k===current));setMission(current);buildRoute();}
   showcase(it.p.clone().setY(it.kind==='startups'?40:10),{r:it.kind==='startups'?(it.sat?520:420):300,spin:.9});
   if(it.kind!=='startups'){it.q.pop=1;}openCard(it);
@@ -1600,7 +1553,7 @@ function frame(){
     DATA=JSON.parse(new TextDecoder().decode(buf));
   }catch(e){$('lp').textContent='Could not load the map. Refresh to try again.';return;}
   for(const [i,D] of DATA.isl.entries()){$('lp').textContent='raising '+PLACE[D.k].en;await new Promise(r=>setTimeout(r,20));build(D,i);}
-  try{const r=await fetch('data/startups.json');if(r.ok){const j=await r.json();if(Array.isArray(j)&&j.length){STARTUPS.length=0;j.forEach(s=>STARTUPS.push([s.lat,s.lon,s.name,s.sector,s.founded||null,s.fact,s.address]));}}}catch(e){}
+  try{const r=await fetch('data/startups.json');if(r.ok){const j=await r.json();if(Array.isArray(j)&&j.length){STARTUPS.length=0;j.forEach(s=>STARTUPS.push([s.lat,s.lon,s.name,s.sector,s.founded||null,s.fact,s.address]));}}}catch(e){console.warn('startup pins: data/startups.json did not load',e);}
   atmosphere();buildModes();buildFireflies();kitRender();
   HO.set(CENTER.x+600,-700,CENTER.z+9800);
   ISL.forEach(I=>{const s=PLACE[I.k],el=document.createElement('div');el.className='tag';el.innerHTML='<div><small></small><span></span></div>';el.querySelector('small').textContent=s.kn;el.querySelector('span').textContent=s.en;el.addEventListener('click',()=>go(I.k));document.body.appendChild(el);I.tag=el;});
