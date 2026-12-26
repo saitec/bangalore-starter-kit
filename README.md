@@ -267,3 +267,5 @@ More notices are in [NOTICE.md](NOTICE.md).
   Made by <a href="https://5aitec.com">@5aitec</a> in Bangalore.<br>
   <sub>p.s. try typing SILKBOARD at 9 am.</sub>
 </p>
+
+**Guides:** [Notes for agents](AGENTS.md) · [whose work we use](THIRD-PARTY.md)
