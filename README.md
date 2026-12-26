@@ -4,6 +4,8 @@
 
 <h1 align="center">Bangalore Starter Kit</h1>
 
+<p align="center"><b>Hosted version:</b> <a href="https://saitec.github.io/bangalore-starter-kit/">saitec.github.io/bangalore-starter-kit</a></p>
+
 <p align="center"><b>The real Bangalore, as a video game.</b><br>Hunt startups. Crawl cafés. Close out the pubs. Type cheat codes.</p>
 
 <p align="center">
